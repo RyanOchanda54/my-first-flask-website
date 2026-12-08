@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Test Portfolio</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>MyWebsite.</h2>
+
+        <div>
+            <a href="/">Home</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Hello, I'm <span>Ryan!</span></h1>
+
+        <p>
+            Welcome to my first website.
+            I'm learning Python and web development.
+        </p>
+
+        <button onclick="window.location.href='/skills'">
+             Explore My Journey
+        </button>
+
+    <section id="about" class="hero">
+        <h1>About Me</h1>
+        <p>I'm passionate about technology,
+        programming and building solutions.</p>
+    </section>
+
+    <section id="contact" class="hero">
+    <h1>Get In Touch</h1>
+
+    <p>
+        Thanks for visiting my website.
+        Feel free to connect with me.
+    </p>
+</section>
+
+    <footer>
+        <p>© 2026 Ryan | Built with Python and Flask.</p>
+    </footer>
+
+</body>
+</html>
